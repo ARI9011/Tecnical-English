@@ -428,7 +428,7 @@ main {
 .img-placeholder {
     margin-top: 14px;
     border: 1px dashed rgba(0, 212, 255, 0.2);
-    height: 130px;
+    width: 600px;
     display: flex;
     align-items: center;
     justify-content: center;
